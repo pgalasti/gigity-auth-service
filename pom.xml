@@ -42,6 +42,13 @@
         </dependency>
     </dependencies>
 
+    <distributionManagement>
+        <repository>
+            <id>github</id>
+            <url>https://maven.pkg.github.com/gig-ity/gigity-auth-service</url>
+        </repository>
+    </distributionManagement>
+
     <build>
         <plugins>
             <plugin>
